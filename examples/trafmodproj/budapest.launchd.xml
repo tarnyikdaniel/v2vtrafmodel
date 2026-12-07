@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <copy file="budapest_cars.net.xml" />
+    <copy file="auto_routes.rou.xml" />
+    <copy file="lane_closure.add.xml" />
+    <copy file="budapest.sumo.cfg" type="config" />
+</launch>

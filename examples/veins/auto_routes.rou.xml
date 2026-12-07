@@ -1,0 +1,12 @@
+<routes>
+    <vType id="car" vClass="passenger" accel="2.6" decel="4.5" length="5" maxSpeed="25"/>
+
+    <route id="main" edges="170213369 599334734 599334729 599334746 599334747 599334748 24301648 170104276 410658496#0 360177728 360177727#0 410658487 529164249 363390392#0 410658492 334713314 334713313#1 170104270"/>
+
+    <route id="alternative" edges="170213369 599334734 599334729 599334746 599334747 599334748 24301648 170104276 410658496#0 410658493 529164249 363390392#0 410658492 334713314 334713313#1 170104270"/>
+
+    <vehicle id="main_car" type="car" route="main" depart="0" speedFactor="1.0"/>
+    <vehicle id="alternative_car" type="car" route="main" depart="0" speedFactor="1.0"/>
+
+    <flow id="background_traffic" type="car" route="main" begin="0" end="500" number="200" departLane="best" departSpeed="max" speedFactor="1.0"/>
+</routes>
